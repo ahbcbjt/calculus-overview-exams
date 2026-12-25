@@ -1,0 +1,3 @@
+- [🏠 全章索引](https://ahbcbjt.github.io/calculus-all-chapters/)
+- [← 第四章 不定积分](https://ahbcbjt.github.io/calculus-indefinite-integral/)
+- [🐙 GitHub](https://github.com/ahbcbjt/calculus-overview-exams)

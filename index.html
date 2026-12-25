@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="南京航空航天大学金城学院蔡高玉老师《高等数学》总览、知识总结与第一次模拟考试、题库精练。">
+  <title>总览与模拟考试 · 高等数学</title>
+  <link rel="stylesheet" href="vendor/docsify/base.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="theme.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('calc-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div id="app">正在加载课程笔记…</div>
+  <button id="theme-toggle" type="button" title="切换浅色 / 深色主题" aria-label="切换浅色 / 深色主题">🌙</button>
+
+  <script>
+    window.$docsify = {
+      name: '总览与模拟考试',
+      repo: 'https://github.com/ahbcbjt/calculus-overview-exams',
+      homepage: 'README.md',
+      loadSidebar: true,
+      loadNavbar: true,
+      mergeNavbar: true,
+      subMaxLevel: 2,
+      maxLevel: 2,
+      notFoundPage: false,
+      search: {
+        paths: 'auto',
+        maxAge: 86400000,
+        placeholder: '搜索本章笔记…',
+        noData: '没有找到相关内容',
+        depth: 3
+      }
+    };
+  </script>
+
+  <!-- All libraries are vendored locally: no CDN requests. -->
+  <script src="vendor/marked/marked.min.js"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/docsify-katex/docsify-katex.js"></script>
+  <script src="obsidian.js"></script>
+  <script src="vendor/docsify/docsify.min.js"></script>
+  <script src="vendor/docsify/plugins/search.min.js"></script>
+  <script src="vendor/docsify/plugins/zoom-image.min.js"></script>
+
+  <noscript>
+    <p>本站需要启用 JavaScript 才能渲染课程笔记。请启用 JavaScript，或直接阅读本仓库中的 Markdown 文件。</p>
+  </noscript>
+</body>
+</html>
